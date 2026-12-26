@@ -333,14 +333,24 @@
 				</span>
 			</td>
 
-			<td class="text-center">
+			<td class="text-center jv-unicode-col">
 				<xsl:if test="unicode[1]">
 					<xsl:choose>
 						<xsl:when test="unicode[1]/@url">
-							<a href="{unicode[1]/@url}" title="{@edition-name} Unicode Standard version"><xsl:value-of select="unicode[1]/@version"/></a>
+							<a href="{unicode[1]/@url}" title="{@edition-name} Unicode Standard version">
+								<xsl:if test="unicode[1]/@version != preceding::java[1]/unicode[1]/@version">
+									<xsl:attribute name="class">jv-new</xsl:attribute>
+								</xsl:if>
+								<xsl:value-of select="unicode[1]/@version"/>
+							</a>
 						</xsl:when>
 						<xsl:otherwise>
-							<span title="{@edition-name} Unicode Standard version"><xsl:value-of select="unicode[1]/@version"/></span>
+							<span title="{@edition-name} Unicode Standard version">
+								<xsl:if test="unicode[1]/@version != preceding::java[1]/unicode[1]/@version">
+									<xsl:attribute name="class">jv-new</xsl:attribute>
+								</xsl:if>
+								<xsl:value-of select="unicode[1]/@version"/>
+							</span>
 						</xsl:otherwise>
 					</xsl:choose>
 				</xsl:if>
