@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<java-versions update-date="2026-12-26" update-time="17:00:00" update-tz="+01:00">
+<java-versions update-date="2026-12-26" update-time="17:20:00" update-tz="+01:00">
 
 	<java id="java-1.0" lang-name="Java 1.0" edition-name="JDK 1.0" jdk-name="JDK 1.0"
 			status="old" lts="no" release-date="1996-01-23"
@@ -838,7 +838,7 @@
 	</java>
 
 	<java id="java-28" lang-name="Java 28" edition-name="Java SE 28" jdk-name="JDK 28"
-			status="future" lts="no" release-date="2027-03-23"
+			status="future" lts="no" release-date="2027-03-09"
 			class-major="72">
 		<jsr id="403" title="Java™ SE 28"/>
 		<unicode version="17.0" name="Unicode 17.0.0" url="https://www.unicode.org/versions/Unicode17.0.0/"
@@ -850,17 +850,24 @@
 	</java>
 
 	<java id="java-29" lang-name="Java 29" edition-name="Java SE 29" jdk-name="JDK 29"
-			status="future" lts="yes" release-date="2027-09-21"
+			status="future" lts="yes" release-date="2027-09-14"
 			class-major="73">
+		<jsr id="404" title="Java™ SE 29"/>
+		<unicode version="18.0" name="Unicode 18.0.0" url="https://www.unicode.org/versions/Unicode18.0.0/"
+				character-javadoc-url="https://download.java.net/java/early_access/jdk29/docs/api/java.base/java/lang/Character.html"/>
+		<api-docs
+				title="Java® Platform, Standard Edition &amp; Java Development Kit Version 29 API Specification"
+				url="https://download.java.net/java/early_access/jdk29/docs/api/"
+				draft="yes"/>
 	</java>
 
 	<java id="java-30" lang-name="Java 30" edition-name="Java SE 30" jdk-name="JDK 30"
-			status="future" lts="no" release-date="2028-03-21"
+			status="future" lts="no" release-date="2028-03"
 			class-major="74">
 	</java>
 
 	<java id="java-31" lang-name="Java 31" edition-name="Java SE 31" jdk-name="JDK 31"
-			status="future" lts="no" release-date="2028-09-19"
+			status="future" lts="no" release-date="2028-09"
 			class-major="75">
 	</java>
 
